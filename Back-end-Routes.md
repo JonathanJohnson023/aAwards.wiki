@@ -38,7 +38,7 @@
 * DELETE /api/website/:website_id/comments - remove a comment
   
 ## `Talent`
-* POST /api/user/:user_id - it will display the users name and info under Jobs section if they choose to 
+* POST /api/user/:user_id - it will display the users name and info under the talent section if they choose to 
 * DELETE /api/user/:user_id - will remove the user from job listings 
   
 ## `Jobs`
