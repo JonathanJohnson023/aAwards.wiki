@@ -1,10 +1,14 @@
 ## `Users`
 column name     | data type | details
 ----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`username  `      | string    | not null, indexed, unique
+`id`              | integer   | not null, primary key
+`username `       | string    | not null, indexed, unique
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
+`description`     | text      |
+`job_role`        | string    |
+`personal_url`    | string    |
+
 
 ## `Collections`
 column name | data type | details
@@ -27,9 +31,7 @@ column name | data type | details
 column name     | data type | details
 ----------------|----------|---------
  `id`           | integer  | not null
- `display_name` | string   | not null
- `body`         | text     | not null
-
+ `user_id`      | integer  | not null
 
 ## `Apply Table`
 column name |data type| details
@@ -48,12 +50,12 @@ column name|data type| details
  `description` | text | not null
  `img_url` | string  | not null
  `user_id` | integer | not null
+ `score_avg`| integer  | not null
 
 ## `Votes`
 column name  | data type| details
 -------------|----------|---------
  `id`        | integer  | not null
- `score_avg` | integer  | not null
  `user_id`   | integer  | not null
  `website_id`| integer  | not null
 
@@ -63,3 +65,4 @@ column name | data type | details
  `id`     | integer  | not null
  `body`   | text     | not null
  `user_id`| integer  | not null
+ `website_id`| integer  | not null
